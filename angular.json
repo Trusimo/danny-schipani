@@ -60,10 +60,10 @@
           "builder": "@angular-devkit/build-angular:dev-server",
           "configurations": {
             "production": {
-              "browserTarget": "danny-schipani:build:production"
+              "buildTarget": "danny-schipani:build:production"
             },
             "development": {
-              "browserTarget": "danny-schipani:build:development"
+              "buildTarget": "danny-schipani:build:development"
             }
           },
           "defaultConfiguration": "development"
@@ -71,7 +71,7 @@
         "extract-i18n": {
           "builder": "@angular-devkit/build-angular:extract-i18n",
           "options": {
-            "browserTarget": "danny-schipani:build"
+            "buildTarget": "danny-schipani:build"
           }
         },
         "test": {
